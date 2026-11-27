@@ -1,0 +1,142 @@
+:root {
+  --dark:  #092328;
+  --teal:  #12544F;
+  --green: #2A835F;
+  --sage:  #8BBB92;
+  --light: #E4F1E7;   
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--teal);
+  color: var(--light);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.site-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 0 1.5rem;
+}
+
+.site-nav {
+  background-color: var(--dark);
+}
+
+.site-nav .navbar-brand {
+  color: var(--sage);
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.site-nav .nav-link {
+  color: var(--sage);
+  font-size: 1.05rem;
+}
+
+.site-nav .nav-link:hover {
+  color: #fff;
+}
+
+.site-nav .navbar-toggler {
+  border-color: var(--sage);
+}
+
+.btn-accent {
+  display: inline-block;
+  background-color: var(--green);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-accent:hover {
+  background-color: var(--sage);
+  color: var(--dark);
+  transform: translateY(-2px);
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.95rem;
+  color: var(--light);
+  background-color: var(--dark);
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero .row {
+  flex: 1;
+  column-gap: clamp(2rem, 8vw, 10rem);  
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.05;
+  margin-bottom: 1.2rem;
+}
+
+.intro {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 480px;
+  color: var(--light);
+  text-align: left;
+  margin-bottom: 1.8rem;
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 6px solid var(--sage);
+  border-radius: 40px;
+  box-shadow: 0 0 35px rgba(139, 187, 146, 0.45);
+}
+
+.course-info {
+  margin-top: 2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(139, 187, 146, 0.35);
+}
+
+.course-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--sage);
+  margin-bottom: 0.3rem;
+}
+
+.course-code {
+  font-size: 1.05rem;
+  letter-spacing: 2px;
+  color: var(--light);
+}
+
+@media (max-width: 767px) {
+  .intro {
+      margin-left: auto;
+      margin-right: auto;
+  }
+}

@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero container">
+
+    <div class="row justify-content-center align-items-center g-5">
+
+        <div class="col-md-auto order-2 order-md-1 text-center text-md-start">
+            <h1 class="hero-title">Hi, I&rsquo;m Dominic</h1>
+            <p class="intro">
+                An aspiring Software Engineer and 2nd year Computer Science student
+                at the Polytechnic University of the Philippines.
+            </p>
+            <a asp-controller="Home" asp-action="About" class="btn-accent">About</a>
+        </div>
+
+        <div class="col-md-auto order-1 order-md-2 text-center">
+            <img src="~/images/dominic.jpg" alt="Photo of Dominic" class="profile-photo" />
+        </div>
+
+    </div>
+
+    <div class="course-info text-center">
+        <h2 class="course-title">Applications Development and Emerging Technologies</h2>
+        <span class="course-code">COMP 019</span>
+    </div>
+
+</section>
